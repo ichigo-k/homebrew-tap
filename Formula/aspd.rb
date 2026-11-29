@@ -5,20 +5,20 @@
 class Aspd < Formula
   desc "Aspis server daemon"
   homepage "https://github.com/ichigo-k/aspis-releases"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.0/aspd_0.1.0_darwin_amd64.tar.gz"
-      sha256 "31f8630a4fbb5c3c412b68dad3cab7d69a5976070d9af249a927e2533b719d99"
+      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.1/aspd_0.1.1_darwin_amd64.tar.gz"
+      sha256 "c5dda546307fd1b37653619f9ebb3cb3b89a5d60d0e11ab2534d495603853d3b"
 
       define_method(:install) do
         bin.install "aspd"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.0/aspd_0.1.0_darwin_arm64.tar.gz"
-      sha256 "3403be92e285481e45ccb9bac46b4331f58cb72d70ece664e147a64f1ab73769"
+      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.1/aspd_0.1.1_darwin_arm64.tar.gz"
+      sha256 "a3badb97ec86dadd5209b2a4a96747b33043836429833d728907b118441c601b"
 
       define_method(:install) do
         bin.install "aspd"
@@ -28,15 +28,15 @@ class Aspd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.0/aspd_0.1.0_linux_amd64.tar.gz"
-      sha256 "54105b0b9074548570ac05e6369857a9c8c5806f7d4b8816d00ef3845ef13178"
+      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.1/aspd_0.1.1_linux_amd64.tar.gz"
+      sha256 "07dfa9cd48c4eff7b1bf647e5aca7ccaeaca6208fd4e809dd2734f17bd92b7e5"
       define_method(:install) do
         bin.install "aspd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.0/aspd_0.1.0_linux_arm64.tar.gz"
-      sha256 "555ecaf66d810c0b48470be421b215e026de30e10d8dbb3a63c42b31df1ebe0c"
+      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.1/aspd_0.1.1_linux_arm64.tar.gz"
+      sha256 "ea724aed679dedc333d16aa476dffcf0d7878a1210fa74e4e3a67c37adce4b6b"
       define_method(:install) do
         bin.install "aspd"
       end

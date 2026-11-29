@@ -5,20 +5,20 @@
 class Asp < Formula
   desc "SSH with sessions that survive, sharing, and a shield (client)"
   homepage "https://github.com/ichigo-k/aspis-releases"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.0/asp_0.1.0_darwin_amd64.tar.gz"
-      sha256 "33a4101987ce44d1c12a0921f51aafb45801ec3007c8ed614210a6a604d41a30"
+      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.1/asp_0.1.1_darwin_amd64.tar.gz"
+      sha256 "f3cdf0ef514882e501a20a3a3ce96ed750a4e17acc38a9fce867fedb0b3e2d00"
 
       define_method(:install) do
         bin.install "asp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.0/asp_0.1.0_darwin_arm64.tar.gz"
-      sha256 "6dbd2f2299321aabe1f7cc9446562107bb5e3629afe24195d6b2160a5a377f94"
+      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.1/asp_0.1.1_darwin_arm64.tar.gz"
+      sha256 "a364ed7f73a7a860157c835dca0606335808a6c29d7fc10b3a841e2343b265be"
 
       define_method(:install) do
         bin.install "asp"
@@ -28,15 +28,15 @@ class Asp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.0/asp_0.1.0_linux_amd64.tar.gz"
-      sha256 "7aa63a50e6d8022fffd198e591105cc593ba0b753f40a7e86fe85271406a9edb"
+      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.1/asp_0.1.1_linux_amd64.tar.gz"
+      sha256 "42d46d2faf3e91f3389a5d305445da021fe1e289b12e5ef537f6f0c9017a31b4"
       define_method(:install) do
         bin.install "asp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.0/asp_0.1.0_linux_arm64.tar.gz"
-      sha256 "6b7234760f90cfed358237c4fa6705c527f2148332fab9999de1d39d9414c6d9"
+      url "https://github.com/ichigo-k/aspis-releases/releases/download/v0.1.1/asp_0.1.1_linux_arm64.tar.gz"
+      sha256 "aa16705240c347aed91bd1db87475bd011bd5e0aaeba9de18d99f8281aae73ec"
       define_method(:install) do
         bin.install "asp"
       end
